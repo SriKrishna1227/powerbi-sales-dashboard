@@ -1,0 +1,601 @@
+OrderID,OrderDate,Region,Category,Product,Quantity,UnitPrice,UnitCost
+1001,2024-01-01,North,Office Supplies,Printer Paper,6,25,16
+1002,2024-01-03,North,Furniture,Bookshelf,5,120,70
+1003,2024-01-04,North,Furniture,Office Chair,9,150,95
+1004,2024-01-05,East,Electronics,Keyboard,10,45,28
+1005,2024-01-05,North,Furniture,Desk,8,260,170
+1006,2024-01-05,North,Furniture,Bookshelf,8,120,70
+1007,2024-01-07,West,Office Supplies,Stapler,8,15,8
+1008,2024-01-10,North,Office Supplies,Notebook Pack,4,12,6
+1009,2024-01-10,North,Furniture,Desk,9,260,170
+1010,2024-01-11,North,Electronics,Keyboard,9,45,28
+1011,2024-01-11,South,Office Supplies,Notebook Pack,2,12,6
+1012,2024-01-15,West,Electronics,Headphones,2,90,55
+1013,2024-01-16,South,Office Supplies,Notebook Pack,2,12,6
+1014,2024-01-16,West,Office Supplies,Notebook Pack,5,12,6
+1015,2024-01-16,South,Furniture,Desk,5,260,170
+1016,2024-01-19,North,Furniture,Office Chair,1,150,95
+1017,2024-01-19,West,Office Supplies,Stapler,10,15,8
+1018,2024-01-24,West,Electronics,Keyboard,4,45,28
+1019,2024-01-25,West,Office Supplies,Printer Paper,1,25,16
+1020,2024-01-26,South,Furniture,Office Chair,3,150,95
+1021,2024-01-26,South,Office Supplies,Stapler,7,15,8
+1022,2024-01-28,South,Electronics,Laptop,6,800,620
+1023,2024-01-29,West,Electronics,Monitor,1,220,150
+1024,2024-01-31,East,Furniture,Bookshelf,7,120,70
+1025,2024-02-01,East,Electronics,Headphones,2,90,55
+1026,2024-02-01,West,Furniture,Office Chair,9,150,95
+1027,2024-02-01,South,Electronics,Monitor,4,220,150
+1028,2024-02-04,East,Electronics,Headphones,10,90,55
+1029,2024-02-05,East,Office Supplies,Pen Set,9,9,4
+1030,2024-02-06,East,Office Supplies,Notebook Pack,2,12,6
+1031,2024-02-07,West,Electronics,Laptop,4,800,620
+1032,2024-02-08,East,Furniture,Office Chair,2,150,95
+1033,2024-02-09,North,Furniture,Desk,9,260,170
+1034,2024-02-11,East,Furniture,Office Chair,10,150,95
+1035,2024-02-12,East,Furniture,Office Chair,5,150,95
+1036,2024-02-13,South,Furniture,Office Chair,5,150,95
+1037,2024-02-16,South,Furniture,Office Chair,5,150,95
+1038,2024-02-17,North,Office Supplies,Printer Paper,10,25,16
+1039,2024-02-20,South,Office Supplies,Printer Paper,8,25,16
+1040,2024-02-22,South,Office Supplies,Pen Set,4,9,4
+1041,2024-02-22,West,Electronics,Monitor,8,220,150
+1042,2024-02-23,North,Office Supplies,Notebook Pack,1,12,6
+1043,2024-02-24,South,Furniture,Bookshelf,6,120,70
+1044,2024-02-25,North,Electronics,Laptop,5,800,620
+1045,2024-02-25,East,Electronics,Monitor,2,220,150
+1046,2024-02-28,East,Electronics,Headphones,1,90,55
+1047,2024-02-28,South,Electronics,Keyboard,8,45,28
+1048,2024-02-28,West,Office Supplies,Printer Paper,5,25,16
+1049,2024-02-29,South,Electronics,Laptop,3,800,620
+1050,2024-02-29,South,Furniture,Desk,8,260,170
+1051,2024-03-02,West,Furniture,Desk,8,260,170
+1052,2024-03-02,East,Office Supplies,Notebook Pack,10,12,6
+1053,2024-03-05,West,Furniture,Office Chair,10,150,95
+1054,2024-03-06,North,Electronics,Headphones,2,90,55
+1055,2024-03-06,East,Office Supplies,Printer Paper,7,25,16
+1056,2024-03-06,North,Office Supplies,Stapler,2,15,8
+1057,2024-03-07,North,Furniture,Desk,6,260,170
+1058,2024-03-08,East,Office Supplies,Stapler,2,15,8
+1059,2024-03-08,South,Office Supplies,Notebook Pack,3,12,6
+1060,2024-03-08,South,Office Supplies,Pen Set,9,9,4
+1061,2024-03-09,West,Office Supplies,Pen Set,1,9,4
+1062,2024-03-10,South,Electronics,Keyboard,7,45,28
+1063,2024-03-12,West,Electronics,Laptop,1,800,620
+1064,2024-03-13,South,Furniture,Bookshelf,7,120,70
+1065,2024-03-15,West,Office Supplies,Printer Paper,2,25,16
+1066,2024-03-15,West,Furniture,Bookshelf,8,120,70
+1067,2024-03-17,East,Furniture,Desk,10,260,170
+1068,2024-03-17,South,Furniture,Bookshelf,2,120,70
+1069,2024-03-19,East,Office Supplies,Stapler,7,15,8
+1070,2024-03-21,East,Furniture,Office Chair,7,150,95
+1071,2024-03-23,South,Electronics,Laptop,8,800,620
+1072,2024-03-23,South,Office Supplies,Stapler,4,15,8
+1073,2024-03-25,North,Office Supplies,Pen Set,1,9,4
+1074,2024-03-28,East,Furniture,Office Chair,8,150,95
+1075,2024-03-28,West,Office Supplies,Stapler,4,15,8
+1076,2024-04-02,North,Electronics,Monitor,6,220,150
+1077,2024-04-03,West,Office Supplies,Pen Set,1,9,4
+1078,2024-04-04,East,Electronics,Monitor,6,220,150
+1079,2024-04-08,West,Furniture,Desk,3,260,170
+1080,2024-04-08,East,Office Supplies,Printer Paper,1,25,16
+1081,2024-04-09,North,Furniture,Office Chair,8,150,95
+1082,2024-04-10,North,Office Supplies,Stapler,2,15,8
+1083,2024-04-10,North,Furniture,Desk,9,260,170
+1084,2024-04-12,West,Electronics,Headphones,8,90,55
+1085,2024-04-13,North,Electronics,Monitor,4,220,150
+1086,2024-04-15,North,Furniture,Desk,1,260,170
+1087,2024-04-15,South,Furniture,Office Chair,1,150,95
+1088,2024-04-17,North,Electronics,Monitor,4,220,150
+1089,2024-04-17,North,Furniture,Office Chair,2,150,95
+1090,2024-04-18,West,Furniture,Bookshelf,2,120,70
+1091,2024-04-19,West,Furniture,Bookshelf,7,120,70
+1092,2024-04-21,South,Furniture,Desk,5,260,170
+1093,2024-04-21,South,Electronics,Laptop,8,800,620
+1094,2024-04-21,North,Office Supplies,Printer Paper,6,25,16
+1095,2024-04-22,North,Furniture,Bookshelf,2,120,70
+1096,2024-04-26,East,Electronics,Keyboard,8,45,28
+1097,2024-04-27,East,Office Supplies,Notebook Pack,8,12,6
+1098,2024-04-27,South,Furniture,Bookshelf,1,120,70
+1099,2024-05-02,South,Electronics,Headphones,2,90,55
+1100,2024-05-02,East,Furniture,Office Chair,7,150,95
+1101,2024-05-03,North,Electronics,Monitor,8,220,150
+1102,2024-05-04,North,Electronics,Keyboard,5,45,28
+1103,2024-05-04,North,Electronics,Headphones,1,90,55
+1104,2024-05-05,North,Office Supplies,Pen Set,5,9,4
+1105,2024-05-06,West,Office Supplies,Printer Paper,6,25,16
+1106,2024-05-06,South,Electronics,Headphones,1,90,55
+1107,2024-05-07,West,Furniture,Desk,3,260,170
+1108,2024-05-09,East,Electronics,Keyboard,1,45,28
+1109,2024-05-12,East,Furniture,Bookshelf,7,120,70
+1110,2024-05-15,North,Furniture,Office Chair,1,150,95
+1111,2024-05-15,East,Electronics,Headphones,6,90,55
+1112,2024-05-20,North,Furniture,Office Chair,7,150,95
+1113,2024-05-21,North,Office Supplies,Notebook Pack,1,12,6
+1114,2024-05-25,North,Office Supplies,Stapler,10,15,8
+1115,2024-05-25,North,Office Supplies,Notebook Pack,1,12,6
+1116,2024-05-26,West,Electronics,Headphones,6,90,55
+1117,2024-05-27,East,Electronics,Monitor,8,220,150
+1118,2024-05-27,West,Office Supplies,Notebook Pack,9,12,6
+1119,2024-05-30,East,Furniture,Desk,10,260,170
+1120,2024-05-30,South,Office Supplies,Notebook Pack,1,12,6
+1121,2024-05-31,East,Furniture,Bookshelf,7,120,70
+1122,2024-06-01,East,Office Supplies,Stapler,2,15,8
+1123,2024-06-01,West,Electronics,Laptop,6,800,620
+1124,2024-06-01,West,Furniture,Desk,4,260,170
+1125,2024-06-04,West,Office Supplies,Notebook Pack,3,12,6
+1126,2024-06-05,North,Furniture,Desk,2,260,170
+1127,2024-06-05,South,Electronics,Keyboard,10,45,28
+1128,2024-06-08,North,Office Supplies,Printer Paper,1,25,16
+1129,2024-06-08,North,Furniture,Bookshelf,6,120,70
+1130,2024-06-08,East,Electronics,Monitor,6,220,150
+1131,2024-06-08,North,Electronics,Headphones,4,90,55
+1132,2024-06-11,West,Electronics,Keyboard,7,45,28
+1133,2024-06-12,South,Furniture,Office Chair,3,150,95
+1134,2024-06-14,South,Furniture,Office Chair,4,150,95
+1135,2024-06-15,North,Electronics,Laptop,9,800,620
+1136,2024-06-17,South,Electronics,Laptop,8,800,620
+1137,2024-06-18,South,Furniture,Office Chair,9,150,95
+1138,2024-06-18,North,Electronics,Laptop,9,800,620
+1139,2024-06-20,North,Furniture,Desk,6,260,170
+1140,2024-06-21,West,Office Supplies,Notebook Pack,1,12,6
+1141,2024-06-22,North,Electronics,Monitor,10,220,150
+1142,2024-06-23,South,Electronics,Laptop,10,800,620
+1143,2024-06-28,East,Furniture,Bookshelf,9,120,70
+1144,2024-06-29,South,Electronics,Headphones,1,90,55
+1145,2024-07-01,East,Furniture,Bookshelf,2,120,70
+1146,2024-07-03,North,Office Supplies,Pen Set,1,9,4
+1147,2024-07-04,South,Electronics,Headphones,3,90,55
+1148,2024-07-06,South,Electronics,Monitor,10,220,150
+1149,2024-07-10,West,Electronics,Keyboard,1,45,28
+1150,2024-07-11,West,Furniture,Office Chair,5,150,95
+1151,2024-07-14,West,Electronics,Headphones,3,90,55
+1152,2024-07-14,East,Furniture,Desk,4,260,170
+1153,2024-07-15,South,Furniture,Desk,7,260,170
+1154,2024-07-15,East,Electronics,Headphones,6,90,55
+1155,2024-07-17,West,Furniture,Bookshelf,2,120,70
+1156,2024-07-18,South,Electronics,Keyboard,4,45,28
+1157,2024-07-18,South,Electronics,Headphones,2,90,55
+1158,2024-07-19,West,Furniture,Bookshelf,4,120,70
+1159,2024-07-19,South,Furniture,Office Chair,1,150,95
+1160,2024-07-20,West,Furniture,Office Chair,10,150,95
+1161,2024-07-20,North,Office Supplies,Notebook Pack,10,12,6
+1162,2024-07-22,South,Electronics,Keyboard,5,45,28
+1163,2024-07-24,North,Electronics,Keyboard,1,45,28
+1164,2024-07-25,West,Office Supplies,Pen Set,9,9,4
+1165,2024-07-27,South,Electronics,Keyboard,7,45,28
+1166,2024-07-28,South,Office Supplies,Stapler,5,15,8
+1167,2024-07-28,North,Furniture,Office Chair,1,150,95
+1168,2024-07-29,West,Furniture,Bookshelf,6,120,70
+1169,2024-07-29,North,Electronics,Laptop,1,800,620
+1170,2024-07-30,North,Furniture,Desk,1,260,170
+1171,2024-07-31,West,Office Supplies,Printer Paper,3,25,16
+1172,2024-08-02,North,Electronics,Laptop,3,800,620
+1173,2024-08-04,South,Electronics,Monitor,5,220,150
+1174,2024-08-05,North,Office Supplies,Pen Set,3,9,4
+1175,2024-08-05,West,Electronics,Laptop,1,800,620
+1176,2024-08-07,West,Electronics,Laptop,7,800,620
+1177,2024-08-11,South,Furniture,Office Chair,7,150,95
+1178,2024-08-11,North,Furniture,Office Chair,6,150,95
+1179,2024-08-22,North,Office Supplies,Printer Paper,8,25,16
+1180,2024-08-23,West,Furniture,Bookshelf,5,120,70
+1181,2024-08-24,West,Furniture,Desk,1,260,170
+1182,2024-08-27,West,Electronics,Keyboard,10,45,28
+1183,2024-08-27,West,Electronics,Keyboard,9,45,28
+1184,2024-08-27,North,Furniture,Desk,6,260,170
+1185,2024-08-27,North,Furniture,Bookshelf,7,120,70
+1186,2024-08-29,West,Furniture,Desk,6,260,170
+1187,2024-09-01,South,Furniture,Desk,1,260,170
+1188,2024-09-01,North,Electronics,Headphones,3,90,55
+1189,2024-09-02,East,Electronics,Monitor,4,220,150
+1190,2024-09-05,South,Furniture,Bookshelf,5,120,70
+1191,2024-09-06,South,Electronics,Headphones,3,90,55
+1192,2024-09-06,South,Electronics,Headphones,6,90,55
+1193,2024-09-08,East,Electronics,Headphones,10,90,55
+1194,2024-09-08,North,Office Supplies,Printer Paper,8,25,16
+1195,2024-09-09,North,Furniture,Office Chair,3,150,95
+1196,2024-09-10,North,Furniture,Office Chair,8,150,95
+1197,2024-09-11,North,Electronics,Headphones,10,90,55
+1198,2024-09-11,South,Electronics,Headphones,3,90,55
+1199,2024-09-11,North,Electronics,Monitor,3,220,150
+1200,2024-09-12,North,Furniture,Bookshelf,6,120,70
+1201,2024-09-14,South,Furniture,Desk,8,260,170
+1202,2024-09-16,East,Furniture,Bookshelf,1,120,70
+1203,2024-09-18,North,Electronics,Headphones,6,90,55
+1204,2024-09-19,East,Furniture,Office Chair,6,150,95
+1205,2024-09-19,East,Office Supplies,Stapler,9,15,8
+1206,2024-09-20,East,Electronics,Keyboard,4,45,28
+1207,2024-09-20,East,Electronics,Laptop,6,800,620
+1208,2024-09-20,North,Office Supplies,Stapler,4,15,8
+1209,2024-09-20,South,Furniture,Bookshelf,2,120,70
+1210,2024-09-22,West,Office Supplies,Printer Paper,3,25,16
+1211,2024-09-23,South,Electronics,Keyboard,3,45,28
+1212,2024-09-23,North,Office Supplies,Notebook Pack,10,12,6
+1213,2024-09-23,South,Electronics,Headphones,6,90,55
+1214,2024-09-23,East,Office Supplies,Printer Paper,4,25,16
+1215,2024-09-24,North,Electronics,Laptop,9,800,620
+1216,2024-09-24,North,Electronics,Headphones,7,90,55
+1217,2024-09-26,South,Furniture,Desk,10,260,170
+1218,2024-09-27,West,Electronics,Headphones,10,90,55
+1219,2024-09-27,East,Electronics,Laptop,10,800,620
+1220,2024-09-28,South,Furniture,Office Chair,5,150,95
+1221,2024-09-28,South,Electronics,Headphones,8,90,55
+1222,2024-09-28,West,Furniture,Office Chair,10,150,95
+1223,2024-09-28,East,Electronics,Headphones,7,90,55
+1224,2024-09-29,East,Furniture,Bookshelf,4,120,70
+1225,2024-10-02,East,Electronics,Laptop,2,800,620
+1226,2024-10-02,West,Office Supplies,Printer Paper,2,25,16
+1227,2024-10-03,West,Furniture,Office Chair,5,150,95
+1228,2024-10-03,West,Office Supplies,Printer Paper,8,25,16
+1229,2024-10-04,West,Electronics,Keyboard,8,45,28
+1230,2024-10-05,North,Furniture,Bookshelf,5,120,70
+1231,2024-10-06,West,Electronics,Keyboard,10,45,28
+1232,2024-10-07,North,Electronics,Laptop,5,800,620
+1233,2024-10-07,North,Furniture,Desk,1,260,170
+1234,2024-10-12,West,Electronics,Headphones,2,90,55
+1235,2024-10-13,South,Furniture,Desk,10,260,170
+1236,2024-10-13,East,Office Supplies,Pen Set,5,9,4
+1237,2024-10-13,North,Electronics,Monitor,3,220,150
+1238,2024-10-13,West,Furniture,Office Chair,10,150,95
+1239,2024-10-14,East,Furniture,Office Chair,6,150,95
+1240,2024-10-14,North,Office Supplies,Notebook Pack,1,12,6
+1241,2024-10-17,North,Office Supplies,Printer Paper,9,25,16
+1242,2024-10-21,North,Office Supplies,Notebook Pack,9,12,6
+1243,2024-10-21,East,Electronics,Monitor,3,220,150
+1244,2024-10-21,South,Furniture,Bookshelf,7,120,70
+1245,2024-10-22,North,Furniture,Office Chair,9,150,95
+1246,2024-10-23,North,Furniture,Office Chair,5,150,95
+1247,2024-10-26,West,Furniture,Desk,6,260,170
+1248,2024-10-29,South,Electronics,Laptop,9,800,620
+1249,2024-11-03,East,Office Supplies,Stapler,8,15,8
+1250,2024-11-03,South,Electronics,Monitor,7,220,150
+1251,2024-11-04,East,Furniture,Desk,4,260,170
+1252,2024-11-04,South,Office Supplies,Printer Paper,4,25,16
+1253,2024-11-05,West,Office Supplies,Printer Paper,6,25,16
+1254,2024-11-06,South,Furniture,Desk,7,260,170
+1255,2024-11-06,West,Office Supplies,Stapler,5,15,8
+1256,2024-11-06,East,Furniture,Bookshelf,8,120,70
+1257,2024-11-06,North,Electronics,Keyboard,9,45,28
+1258,2024-11-11,West,Office Supplies,Printer Paper,7,25,16
+1259,2024-11-12,North,Furniture,Office Chair,8,150,95
+1260,2024-11-12,North,Electronics,Monitor,8,220,150
+1261,2024-11-12,West,Furniture,Bookshelf,1,120,70
+1262,2024-11-14,East,Electronics,Headphones,3,90,55
+1263,2024-11-14,South,Office Supplies,Printer Paper,10,25,16
+1264,2024-11-15,South,Office Supplies,Pen Set,5,9,4
+1265,2024-11-15,West,Electronics,Headphones,4,90,55
+1266,2024-11-15,North,Electronics,Headphones,8,90,55
+1267,2024-11-15,West,Office Supplies,Printer Paper,10,25,16
+1268,2024-11-15,West,Office Supplies,Stapler,7,15,8
+1269,2024-11-20,South,Office Supplies,Pen Set,10,9,4
+1270,2024-11-24,West,Furniture,Bookshelf,5,120,70
+1271,2024-11-24,North,Electronics,Laptop,9,800,620
+1272,2024-11-26,East,Electronics,Headphones,5,90,55
+1273,2024-11-27,North,Electronics,Keyboard,2,45,28
+1274,2024-11-27,West,Furniture,Bookshelf,1,120,70
+1275,2024-11-27,West,Electronics,Keyboard,5,45,28
+1276,2024-11-28,North,Furniture,Desk,4,260,170
+1277,2024-11-29,East,Furniture,Desk,4,260,170
+1278,2024-11-30,West,Office Supplies,Printer Paper,9,25,16
+1279,2024-11-30,South,Office Supplies,Pen Set,4,9,4
+1280,2024-12-01,North,Electronics,Monitor,3,220,150
+1281,2024-12-04,South,Electronics,Keyboard,3,45,28
+1282,2024-12-04,South,Furniture,Bookshelf,6,120,70
+1283,2024-12-05,North,Furniture,Office Chair,1,150,95
+1284,2024-12-09,North,Office Supplies,Pen Set,5,9,4
+1285,2024-12-10,North,Furniture,Desk,6,260,170
+1286,2024-12-12,West,Office Supplies,Stapler,1,15,8
+1287,2024-12-13,West,Furniture,Office Chair,2,150,95
+1288,2024-12-14,North,Office Supplies,Stapler,4,15,8
+1289,2024-12-15,West,Office Supplies,Printer Paper,1,25,16
+1290,2024-12-16,West,Electronics,Headphones,6,90,55
+1291,2024-12-18,East,Furniture,Bookshelf,6,120,70
+1292,2024-12-21,West,Furniture,Desk,2,260,170
+1293,2024-12-22,South,Furniture,Office Chair,2,150,95
+1294,2024-12-22,South,Electronics,Keyboard,8,45,28
+1295,2024-12-23,East,Electronics,Laptop,1,800,620
+1296,2024-12-25,South,Office Supplies,Pen Set,6,9,4
+1297,2024-12-26,South,Office Supplies,Notebook Pack,5,12,6
+1298,2024-12-27,East,Electronics,Headphones,9,90,55
+1299,2024-12-27,West,Furniture,Bookshelf,6,120,70
+1300,2024-12-29,West,Electronics,Headphones,10,90,55
+1301,2024-12-30,South,Electronics,Monitor,10,220,150
+1302,2024-12-30,West,Electronics,Keyboard,2,45,28
+1303,2024-12-31,East,Furniture,Office Chair,1,150,95
+1304,2024-12-31,East,Office Supplies,Printer Paper,7,25,16
+1305,2025-01-05,East,Electronics,Laptop,2,800,620
+1306,2025-01-05,South,Office Supplies,Pen Set,2,9,4
+1307,2025-01-06,South,Furniture,Desk,6,260,170
+1308,2025-01-07,North,Furniture,Office Chair,8,150,95
+1309,2025-01-07,West,Office Supplies,Printer Paper,7,25,16
+1310,2025-01-09,North,Office Supplies,Printer Paper,5,25,16
+1311,2025-01-10,South,Office Supplies,Stapler,3,15,8
+1312,2025-01-11,West,Office Supplies,Printer Paper,10,25,16
+1313,2025-01-12,North,Furniture,Office Chair,4,150,95
+1314,2025-01-16,West,Office Supplies,Printer Paper,10,25,16
+1315,2025-01-17,West,Furniture,Office Chair,9,150,95
+1316,2025-01-19,North,Electronics,Keyboard,1,45,28
+1317,2025-01-19,South,Furniture,Bookshelf,6,120,70
+1318,2025-01-20,East,Electronics,Monitor,10,220,150
+1319,2025-01-20,North,Furniture,Bookshelf,1,120,70
+1320,2025-01-20,East,Furniture,Office Chair,1,150,95
+1321,2025-01-20,West,Furniture,Bookshelf,10,120,70
+1322,2025-01-23,East,Electronics,Laptop,7,800,620
+1323,2025-01-25,East,Electronics,Keyboard,9,45,28
+1324,2025-01-28,East,Furniture,Bookshelf,9,120,70
+1325,2025-01-29,South,Electronics,Laptop,7,800,620
+1326,2025-01-29,North,Furniture,Desk,2,260,170
+1327,2025-02-02,West,Furniture,Bookshelf,3,120,70
+1328,2025-02-02,North,Furniture,Office Chair,5,150,95
+1329,2025-02-03,East,Office Supplies,Stapler,7,15,8
+1330,2025-02-03,South,Office Supplies,Notebook Pack,4,12,6
+1331,2025-02-04,South,Furniture,Office Chair,8,150,95
+1332,2025-02-06,South,Office Supplies,Pen Set,4,9,4
+1333,2025-02-07,West,Electronics,Keyboard,1,45,28
+1334,2025-02-08,North,Office Supplies,Printer Paper,3,25,16
+1335,2025-02-09,North,Furniture,Desk,3,260,170
+1336,2025-02-11,West,Office Supplies,Pen Set,5,9,4
+1337,2025-02-11,West,Office Supplies,Printer Paper,5,25,16
+1338,2025-02-11,North,Electronics,Laptop,4,800,620
+1339,2025-02-12,South,Furniture,Bookshelf,9,120,70
+1340,2025-02-12,West,Furniture,Desk,8,260,170
+1341,2025-02-13,West,Office Supplies,Printer Paper,6,25,16
+1342,2025-02-13,South,Electronics,Laptop,6,800,620
+1343,2025-02-15,South,Office Supplies,Pen Set,7,9,4
+1344,2025-02-15,East,Furniture,Bookshelf,9,120,70
+1345,2025-02-18,South,Furniture,Bookshelf,5,120,70
+1346,2025-02-18,West,Electronics,Headphones,4,90,55
+1347,2025-02-19,West,Office Supplies,Notebook Pack,5,12,6
+1348,2025-02-19,South,Electronics,Headphones,3,90,55
+1349,2025-02-22,South,Office Supplies,Pen Set,10,9,4
+1350,2025-02-23,East,Office Supplies,Printer Paper,1,25,16
+1351,2025-02-23,West,Furniture,Bookshelf,9,120,70
+1352,2025-02-25,North,Office Supplies,Pen Set,1,9,4
+1353,2025-02-26,South,Furniture,Desk,7,260,170
+1354,2025-02-26,North,Office Supplies,Notebook Pack,8,12,6
+1355,2025-02-27,South,Electronics,Keyboard,9,45,28
+1356,2025-02-28,East,Furniture,Desk,5,260,170
+1357,2025-03-01,East,Office Supplies,Printer Paper,2,25,16
+1358,2025-03-02,West,Electronics,Keyboard,6,45,28
+1359,2025-03-03,South,Office Supplies,Stapler,5,15,8
+1360,2025-03-04,South,Electronics,Monitor,8,220,150
+1361,2025-03-05,East,Electronics,Laptop,8,800,620
+1362,2025-03-06,North,Furniture,Desk,1,260,170
+1363,2025-03-06,East,Office Supplies,Printer Paper,9,25,16
+1364,2025-03-07,East,Electronics,Laptop,6,800,620
+1365,2025-03-07,North,Electronics,Monitor,7,220,150
+1366,2025-03-08,East,Office Supplies,Notebook Pack,4,12,6
+1367,2025-03-08,North,Furniture,Bookshelf,5,120,70
+1368,2025-03-08,South,Furniture,Bookshelf,7,120,70
+1369,2025-03-09,North,Furniture,Desk,10,260,170
+1370,2025-03-11,West,Office Supplies,Stapler,1,15,8
+1371,2025-03-12,West,Office Supplies,Printer Paper,1,25,16
+1372,2025-03-14,East,Furniture,Office Chair,2,150,95
+1373,2025-03-14,West,Office Supplies,Printer Paper,4,25,16
+1374,2025-03-16,West,Furniture,Office Chair,9,150,95
+1375,2025-03-16,South,Office Supplies,Stapler,10,15,8
+1376,2025-03-17,North,Electronics,Laptop,7,800,620
+1377,2025-03-18,South,Furniture,Office Chair,1,150,95
+1378,2025-03-18,North,Furniture,Desk,7,260,170
+1379,2025-03-19,South,Electronics,Laptop,3,800,620
+1380,2025-03-22,East,Electronics,Headphones,1,90,55
+1381,2025-03-22,West,Office Supplies,Pen Set,9,9,4
+1382,2025-03-22,North,Electronics,Monitor,6,220,150
+1383,2025-03-27,North,Electronics,Headphones,8,90,55
+1384,2025-03-29,South,Furniture,Bookshelf,5,120,70
+1385,2025-04-01,East,Office Supplies,Printer Paper,6,25,16
+1386,2025-04-01,East,Electronics,Monitor,6,220,150
+1387,2025-04-02,West,Electronics,Keyboard,9,45,28
+1388,2025-04-02,South,Office Supplies,Stapler,8,15,8
+1389,2025-04-02,South,Office Supplies,Notebook Pack,1,12,6
+1390,2025-04-04,East,Furniture,Office Chair,4,150,95
+1391,2025-04-05,South,Furniture,Office Chair,4,150,95
+1392,2025-04-06,East,Office Supplies,Printer Paper,8,25,16
+1393,2025-04-08,South,Office Supplies,Stapler,9,15,8
+1394,2025-04-08,East,Furniture,Bookshelf,5,120,70
+1395,2025-04-09,West,Electronics,Monitor,5,220,150
+1396,2025-04-12,East,Electronics,Laptop,8,800,620
+1397,2025-04-12,West,Electronics,Headphones,9,90,55
+1398,2025-04-12,South,Furniture,Office Chair,9,150,95
+1399,2025-04-20,East,Furniture,Office Chair,8,150,95
+1400,2025-04-21,East,Office Supplies,Stapler,5,15,8
+1401,2025-04-21,West,Office Supplies,Printer Paper,6,25,16
+1402,2025-04-21,West,Furniture,Desk,2,260,170
+1403,2025-04-21,East,Office Supplies,Printer Paper,10,25,16
+1404,2025-04-22,East,Furniture,Desk,2,260,170
+1405,2025-04-22,South,Furniture,Office Chair,5,150,95
+1406,2025-04-23,West,Electronics,Monitor,6,220,150
+1407,2025-04-27,East,Furniture,Desk,7,260,170
+1408,2025-04-29,North,Office Supplies,Notebook Pack,6,12,6
+1409,2025-05-01,South,Office Supplies,Printer Paper,1,25,16
+1410,2025-05-02,South,Office Supplies,Printer Paper,8,25,16
+1411,2025-05-06,North,Furniture,Desk,6,260,170
+1412,2025-05-09,North,Office Supplies,Stapler,3,15,8
+1413,2025-05-10,North,Furniture,Office Chair,4,150,95
+1414,2025-05-11,East,Office Supplies,Printer Paper,5,25,16
+1415,2025-05-12,North,Furniture,Bookshelf,4,120,70
+1416,2025-05-13,South,Electronics,Headphones,7,90,55
+1417,2025-05-18,South,Furniture,Office Chair,2,150,95
+1418,2025-05-19,West,Electronics,Monitor,6,220,150
+1419,2025-05-20,West,Furniture,Office Chair,5,150,95
+1420,2025-05-21,North,Office Supplies,Printer Paper,8,25,16
+1421,2025-05-22,South,Furniture,Office Chair,3,150,95
+1422,2025-05-24,West,Office Supplies,Printer Paper,6,25,16
+1423,2025-05-24,West,Office Supplies,Pen Set,10,9,4
+1424,2025-05-27,North,Furniture,Office Chair,2,150,95
+1425,2025-05-28,East,Electronics,Monitor,9,220,150
+1426,2025-05-29,East,Furniture,Office Chair,10,150,95
+1427,2025-05-30,East,Furniture,Bookshelf,4,120,70
+1428,2025-05-31,South,Office Supplies,Notebook Pack,2,12,6
+1429,2025-05-31,West,Electronics,Headphones,4,90,55
+1430,2025-05-31,South,Furniture,Bookshelf,1,120,70
+1431,2025-06-01,West,Office Supplies,Printer Paper,4,25,16
+1432,2025-06-02,South,Office Supplies,Pen Set,5,9,4
+1433,2025-06-02,East,Electronics,Monitor,1,220,150
+1434,2025-06-02,South,Office Supplies,Printer Paper,4,25,16
+1435,2025-06-06,North,Office Supplies,Notebook Pack,3,12,6
+1436,2025-06-06,North,Electronics,Headphones,9,90,55
+1437,2025-06-07,West,Electronics,Monitor,10,220,150
+1438,2025-06-08,East,Electronics,Monitor,7,220,150
+1439,2025-06-08,West,Office Supplies,Stapler,1,15,8
+1440,2025-06-10,West,Electronics,Headphones,10,90,55
+1441,2025-06-11,West,Furniture,Desk,4,260,170
+1442,2025-06-13,East,Furniture,Desk,2,260,170
+1443,2025-06-14,North,Furniture,Desk,1,260,170
+1444,2025-06-16,North,Furniture,Bookshelf,2,120,70
+1445,2025-06-16,South,Electronics,Keyboard,1,45,28
+1446,2025-06-17,East,Furniture,Bookshelf,8,120,70
+1447,2025-06-17,West,Electronics,Headphones,6,90,55
+1448,2025-06-18,West,Office Supplies,Notebook Pack,2,12,6
+1449,2025-06-18,West,Electronics,Laptop,10,800,620
+1450,2025-06-19,South,Furniture,Bookshelf,7,120,70
+1451,2025-06-20,South,Furniture,Desk,10,260,170
+1452,2025-06-23,West,Electronics,Keyboard,4,45,28
+1453,2025-06-23,East,Furniture,Office Chair,7,150,95
+1454,2025-06-23,West,Electronics,Monitor,8,220,150
+1455,2025-06-24,North,Office Supplies,Stapler,2,15,8
+1456,2025-07-02,North,Electronics,Monitor,9,220,150
+1457,2025-07-05,West,Electronics,Keyboard,8,45,28
+1458,2025-07-07,South,Electronics,Monitor,2,220,150
+1459,2025-07-10,South,Electronics,Headphones,9,90,55
+1460,2025-07-14,North,Office Supplies,Notebook Pack,10,12,6
+1461,2025-07-14,North,Furniture,Office Chair,5,150,95
+1462,2025-07-14,East,Office Supplies,Stapler,9,15,8
+1463,2025-07-15,West,Furniture,Office Chair,2,150,95
+1464,2025-07-15,West,Office Supplies,Printer Paper,6,25,16
+1465,2025-07-16,North,Electronics,Laptop,7,800,620
+1466,2025-07-17,West,Furniture,Bookshelf,6,120,70
+1467,2025-07-18,South,Electronics,Laptop,4,800,620
+1468,2025-07-19,South,Office Supplies,Pen Set,7,9,4
+1469,2025-07-21,West,Electronics,Monitor,6,220,150
+1470,2025-07-22,East,Office Supplies,Notebook Pack,9,12,6
+1471,2025-07-24,West,Electronics,Monitor,3,220,150
+1472,2025-07-29,East,Office Supplies,Notebook Pack,2,12,6
+1473,2025-07-29,East,Office Supplies,Pen Set,3,9,4
+1474,2025-07-29,East,Furniture,Office Chair,9,150,95
+1475,2025-08-01,East,Furniture,Office Chair,10,150,95
+1476,2025-08-02,North,Electronics,Headphones,10,90,55
+1477,2025-08-02,North,Furniture,Office Chair,8,150,95
+1478,2025-08-02,East,Electronics,Laptop,3,800,620
+1479,2025-08-02,West,Office Supplies,Notebook Pack,10,12,6
+1480,2025-08-03,West,Furniture,Desk,1,260,170
+1481,2025-08-04,West,Electronics,Laptop,1,800,620
+1482,2025-08-05,South,Electronics,Keyboard,1,45,28
+1483,2025-08-06,South,Electronics,Monitor,5,220,150
+1484,2025-08-07,West,Furniture,Office Chair,10,150,95
+1485,2025-08-10,West,Electronics,Headphones,8,90,55
+1486,2025-08-11,South,Furniture,Office Chair,2,150,95
+1487,2025-08-12,South,Furniture,Bookshelf,2,120,70
+1488,2025-08-13,North,Electronics,Monitor,8,220,150
+1489,2025-08-14,West,Office Supplies,Pen Set,9,9,4
+1490,2025-08-16,East,Electronics,Headphones,8,90,55
+1491,2025-08-18,East,Office Supplies,Printer Paper,2,25,16
+1492,2025-08-19,North,Electronics,Keyboard,10,45,28
+1493,2025-08-20,South,Furniture,Bookshelf,4,120,70
+1494,2025-08-22,South,Furniture,Office Chair,1,150,95
+1495,2025-08-22,South,Electronics,Headphones,1,90,55
+1496,2025-08-22,South,Office Supplies,Notebook Pack,2,12,6
+1497,2025-08-24,North,Electronics,Monitor,8,220,150
+1498,2025-08-27,West,Office Supplies,Printer Paper,2,25,16
+1499,2025-08-31,East,Office Supplies,Notebook Pack,10,12,6
+1500,2025-09-01,North,Electronics,Keyboard,4,45,28
+1501,2025-09-01,North,Office Supplies,Notebook Pack,4,12,6
+1502,2025-09-02,West,Electronics,Headphones,3,90,55
+1503,2025-09-05,South,Office Supplies,Stapler,8,15,8
+1504,2025-09-07,West,Furniture,Bookshelf,4,120,70
+1505,2025-09-08,East,Office Supplies,Stapler,10,15,8
+1506,2025-09-09,West,Office Supplies,Notebook Pack,1,12,6
+1507,2025-09-14,East,Electronics,Laptop,2,800,620
+1508,2025-09-14,North,Office Supplies,Stapler,10,15,8
+1509,2025-09-15,South,Electronics,Headphones,3,90,55
+1510,2025-09-15,West,Office Supplies,Notebook Pack,10,12,6
+1511,2025-09-15,North,Electronics,Monitor,6,220,150
+1512,2025-09-16,East,Electronics,Keyboard,2,45,28
+1513,2025-09-16,North,Electronics,Monitor,9,220,150
+1514,2025-09-17,North,Furniture,Bookshelf,8,120,70
+1515,2025-09-19,East,Office Supplies,Printer Paper,4,25,16
+1516,2025-09-19,North,Furniture,Office Chair,10,150,95
+1517,2025-09-20,South,Electronics,Laptop,10,800,620
+1518,2025-09-20,South,Furniture,Desk,5,260,170
+1519,2025-09-22,East,Office Supplies,Notebook Pack,9,12,6
+1520,2025-09-25,South,Furniture,Bookshelf,8,120,70
+1521,2025-09-28,South,Electronics,Laptop,2,800,620
+1522,2025-09-28,West,Office Supplies,Notebook Pack,8,12,6
+1523,2025-09-29,South,Furniture,Bookshelf,3,120,70
+1524,2025-10-02,East,Furniture,Desk,1,260,170
+1525,2025-10-03,West,Office Supplies,Printer Paper,5,25,16
+1526,2025-10-04,South,Furniture,Bookshelf,9,120,70
+1527,2025-10-05,West,Office Supplies,Stapler,5,15,8
+1528,2025-10-05,East,Furniture,Office Chair,4,150,95
+1529,2025-10-05,East,Office Supplies,Printer Paper,3,25,16
+1530,2025-10-06,South,Electronics,Laptop,10,800,620
+1531,2025-10-06,East,Furniture,Bookshelf,5,120,70
+1532,2025-10-07,West,Office Supplies,Stapler,9,15,8
+1533,2025-10-07,South,Electronics,Keyboard,9,45,28
+1534,2025-10-08,North,Office Supplies,Pen Set,6,9,4
+1535,2025-10-08,West,Furniture,Office Chair,1,150,95
+1536,2025-10-08,West,Office Supplies,Notebook Pack,1,12,6
+1537,2025-10-09,North,Furniture,Desk,3,260,170
+1538,2025-10-11,West,Electronics,Monitor,2,220,150
+1539,2025-10-12,West,Electronics,Laptop,9,800,620
+1540,2025-10-13,East,Office Supplies,Stapler,5,15,8
+1541,2025-10-13,North,Electronics,Keyboard,6,45,28
+1542,2025-10-19,North,Electronics,Laptop,3,800,620
+1543,2025-10-19,South,Office Supplies,Printer Paper,6,25,16
+1544,2025-10-20,South,Office Supplies,Pen Set,5,9,4
+1545,2025-10-20,South,Electronics,Laptop,9,800,620
+1546,2025-10-20,South,Office Supplies,Printer Paper,5,25,16
+1547,2025-10-22,West,Electronics,Keyboard,7,45,28
+1548,2025-10-23,West,Office Supplies,Stapler,4,15,8
+1549,2025-10-24,East,Office Supplies,Stapler,7,15,8
+1550,2025-10-27,West,Electronics,Headphones,4,90,55
+1551,2025-10-30,South,Furniture,Desk,5,260,170
+1552,2025-11-01,East,Furniture,Office Chair,4,150,95
+1553,2025-11-02,North,Electronics,Headphones,2,90,55
+1554,2025-11-02,North,Furniture,Desk,10,260,170
+1555,2025-11-02,South,Electronics,Monitor,5,220,150
+1556,2025-11-02,East,Furniture,Bookshelf,9,120,70
+1557,2025-11-04,West,Electronics,Headphones,3,90,55
+1558,2025-11-04,East,Office Supplies,Printer Paper,1,25,16
+1559,2025-11-05,West,Furniture,Desk,3,260,170
+1560,2025-11-05,West,Furniture,Desk,9,260,170
+1561,2025-11-07,South,Electronics,Keyboard,8,45,28
+1562,2025-11-09,South,Office Supplies,Stapler,9,15,8
+1563,2025-11-10,West,Electronics,Laptop,2,800,620
+1564,2025-11-11,North,Electronics,Keyboard,4,45,28
+1565,2025-11-13,West,Office Supplies,Stapler,5,15,8
+1566,2025-11-14,North,Furniture,Desk,5,260,170
+1567,2025-11-14,South,Office Supplies,Stapler,2,15,8
+1568,2025-11-15,West,Furniture,Office Chair,6,150,95
+1569,2025-11-15,West,Office Supplies,Stapler,3,15,8
+1570,2025-11-15,South,Furniture,Office Chair,10,150,95
+1571,2025-11-16,South,Office Supplies,Stapler,8,15,8
+1572,2025-11-18,East,Electronics,Laptop,7,800,620
+1573,2025-11-21,East,Electronics,Laptop,5,800,620
+1574,2025-11-22,East,Furniture,Desk,8,260,170
+1575,2025-11-22,West,Electronics,Monitor,10,220,150
+1576,2025-11-24,North,Electronics,Headphones,6,90,55
+1577,2025-11-24,West,Office Supplies,Pen Set,2,9,4
+1578,2025-11-26,South,Furniture,Desk,5,260,170
+1579,2025-11-27,West,Office Supplies,Stapler,7,15,8
+1580,2025-11-27,South,Furniture,Bookshelf,8,120,70
+1581,2025-11-29,North,Office Supplies,Stapler,9,15,8
+1582,2025-11-29,North,Furniture,Office Chair,5,150,95
+1583,2025-11-30,South,Furniture,Office Chair,2,150,95
+1584,2025-12-05,West,Electronics,Headphones,10,90,55
+1585,2025-12-05,East,Office Supplies,Notebook Pack,4,12,6
+1586,2025-12-07,East,Furniture,Desk,1,260,170
+1587,2025-12-09,South,Electronics,Laptop,9,800,620
+1588,2025-12-10,East,Furniture,Desk,5,260,170
+1589,2025-12-12,West,Furniture,Bookshelf,10,120,70
+1590,2025-12-12,East,Electronics,Keyboard,9,45,28
+1591,2025-12-13,East,Furniture,Bookshelf,3,120,70
+1592,2025-12-13,North,Furniture,Desk,1,260,170
+1593,2025-12-14,North,Office Supplies,Notebook Pack,5,12,6
+1594,2025-12-15,West,Electronics,Laptop,4,800,620
+1595,2025-12-17,South,Electronics,Keyboard,2,45,28
+1596,2025-12-20,North,Furniture,Bookshelf,6,120,70
+1597,2025-12-27,West,Electronics,Headphones,8,90,55
+1598,2025-12-27,South,Office Supplies,Pen Set,1,9,4
+1599,2025-12-30,North,Furniture,Bookshelf,2,120,70
+1600,2025-12-31,East,Electronics,Monitor,6,220,150

@@ -1,0 +1,40 @@
+-- =====================================================
+-- Sales Dashboard | DAX Measures
+-- Table name used: Sales (imported from data/sales_data.csv)
+-- =====================================================
+
+-- Date table (Modeling > New table). Then mark it as a date table
+-- and create a relationship: 'Date'[Date] -> Sales[OrderDate]
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month No", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "MMM" )
+)
+
+-- Core measures
+Total Sales =
+SUMX ( Sales, Sales[Quantity] * Sales[UnitPrice] )
+
+Total Cost =
+SUMX ( Sales, Sales[Quantity] * Sales[UnitCost] )
+
+Total Profit =
+[Total Sales] - [Total Cost]
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Sales] )
+
+Total Orders =
+DISTINCTCOUNT ( Sales[OrderID] )
+
+Avg Order Value =
+DIVIDE ( [Total Sales], [Total Orders] )
+
+-- Time intelligence
+Sales LY =
+CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Sales YoY % =
+DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
