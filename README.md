@@ -25,8 +25,6 @@ A simple one-page Power BI dashboard that tracks sales, profit and growth across
 
 ## Dashboard
 
-![Dashboard](images/dashboard.png)
-
 **Visuals used**
 
 - KPI cards: Total Sales, Total Profit, Profit Margin %, Total Orders
